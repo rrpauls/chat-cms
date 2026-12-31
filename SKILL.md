@@ -1,6 +1,6 @@
 ---
 name: chat-cms
-description: Use when the user wants to manage website content through chat: edit/update website text, image/photo galleries, uploads, replacements, reordering, restoration, translation/localization, CMS/Chat CMS, Stenographer/Stenotypist; также: редактировать сайт/текст, галерея, фото, перевод, локализация, стенограф/стенотипист.
+description: "Use when the user wants to manage website content through chat: edit/update website text, image/photo galleries, uploads, replacements, reordering, restoration, translation/localization, CMS/Chat CMS, Stenographer/Stenotypist; также: редактировать сайт/текст, галерея, фото, перевод, локализация, стенограф/стенотипист."
 ---
 
 # Chat CMS — Chat Content Management System
