@@ -14,10 +14,12 @@ github:
 
 authorization:
   required: true
+  # Null, missing, or empty codewords disable every write. Reading remains allowed.
   codeword: null
   per_transaction: true
 
-creator_contact_url: https://www.google.com/
+# Replace this placeholder with the creator's real contact URL before profile activation.
+creator_contact_url: <contact-url>
 
 content_classes: []
 

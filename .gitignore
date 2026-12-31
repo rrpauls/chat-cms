@@ -1,0 +1,5 @@
+profiles/*.yaml
+!profiles/template.yaml
+
+__pycache__/
+*.py[cod]
